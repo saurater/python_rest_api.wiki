@@ -13,4 +13,4 @@ Every time you use an app, that aapp is using an API. For example, when you use 
 
 
 # Whats is REST
-bla bla bla
+REST (****RE****presentational ****S****tate ****T****ransfer) is a particular type of API that allows the transfer of data (also known as state, as the acronym would imply) over the internet. So these slashes are actually a URL
