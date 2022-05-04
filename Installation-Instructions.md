@@ -2,7 +2,8 @@
 ![Folders Hierarchy](https://github.com/saurater/python_rest_api/blob/main/hierarquia%20de%20pastas.png)
 
 # 2. Downloading Python
-## 2.1 Go to [https://www.python.org/downloads/](Download Python)
+## 2.1 Go to link below
+  [https://www.python.org/downloads/](Python Download)
 
 ## 2.2 Installing Python
      1. Double click the installation file.
