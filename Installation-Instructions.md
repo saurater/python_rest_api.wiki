@@ -14,3 +14,5 @@ Please fill free to use the IDE of your choice.
 
 I usually use Spyder
 [Spyder](https://github.com/spyder-ide/spyder/releases/latest/download/Spyder_64bit_full.exe)
+
+****Spyder**** is a free and open source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts.
