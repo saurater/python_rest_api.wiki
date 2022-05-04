@@ -9,7 +9,7 @@
 ## 2.2 Installing Python
      1. Double click the installation file.
      2. Make sure to select Add Python to Environment Variable 
-# 3. Download and IDE
+# 3. Downloading an IDE
 Please fill free to use the IDE of your choice.
 
 I usually use Spyder
