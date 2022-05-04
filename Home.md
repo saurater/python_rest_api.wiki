@@ -16,16 +16,10 @@ Every time you use an app, that aapp is using an API. For example, when you use 
 REST (****RE****presentational ****S****tate ****T****ransfer) is a particular type of API that allows the transfer of data (also known as state, as the acronym would imply) over the internet. it uses a JSON Format. Older types of protocols used to used XML.
 
 ## RESP API Main Methods
-{| class="wikitable"
-|+ Caption text
+{| align=right
+| AA || BB
 |-
-! Header text !! Header text !! Header text
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
+| CC || DD
 |}
 
 
