@@ -3,7 +3,8 @@
 
 # 2. Downloading Python
 ## 2.1 Go to link below
-  [https://www.python.org/downloads/](Python Download)
+ 
+[Python Download](https://www.python.org/downloads/)
 
 ## 2.2 Installing Python
      1. Double click the installation file.
