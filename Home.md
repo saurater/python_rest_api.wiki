@@ -2,7 +2,7 @@
 # What is an API?
 ****API**** stands for for ****Application Programming Interface****, which is a piece of software that allows two applications to talk to each other.
 
-Every time you use an app, that aapp is using an API. For example, when you use Google Map asking for a specific location, your phone sends a request to Google Maps with the name of the city. Google Maps receives this request and retunr all the data you need and no more than that.
+Every time you use an app, you are using an API's. For example, when you use Google Map asking for a specific location, your phone sends a request to Google Maps with the name of the city. Google Maps receives this request and retunr all the data you need and no more than that.
 
 ## Advantages of using an API
 1. Security - The applications are never fully exposed to each other. For example, if a table with lots of columns, yuo can create an API to return just part of those columns to which you have authorized.
