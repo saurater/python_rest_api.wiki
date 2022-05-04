@@ -2,7 +2,7 @@
 ![Folders Hierarchy](https://github.com/saurater/python_rest_api/blob/main/hierarquia%20de%20pastas.png)
 
 # 2. Downloading Python
-## 2.1 Go to link below
+## 2.1 follow the link below
  
 [Python Download](https://www.python.org/downloads/)
 
