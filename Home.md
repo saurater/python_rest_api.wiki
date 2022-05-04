@@ -13,7 +13,7 @@ Every time you use an app, you are using an API's. For example, when you use Goo
 
 
 # Whats is REST API?
-REST (****RE****presentational ****S****tate ****T****ransfer) is a particular type of API that allows the transfer of data (also known as state, as the acronym would imply) over the internet. it uses a JSON Format. Older types of protocols used to used XML.
+REST (****RE****presentational ****S****tate ****T****ransfer) is a particular type of API that allows the transfer of data (also known as state, as the acronym would imply) over the internet. it uses a JSON Format. Older types of protocols used to use XML.
 
 ## RESP API Main Methods
 | Method| Description |
